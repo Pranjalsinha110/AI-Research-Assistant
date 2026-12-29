@@ -8,7 +8,8 @@ const Planner = ({plan=[]}) => {
     "bx-world",
     "bx-book-open",
     "bx-git-compare",
-    "bx-file"
+    "bx-file",
+    
 ];
 
    const getStepTitle = (step) => {
